@@ -21,6 +21,7 @@ desafio????
 https://web.dio.me/lab/criando-seu-primeiro-projeto-pratico-com-orientacao-a-objetos-em-java/learning/0e0920e5-7c19-4d63-a714-e5c3ce48b54a
 
 
+
 Conhecendo Collections Java
 caraca ela organizou a aula no git, que perfeição #!S2!
 https://github.com/cami-la/collections-java-api-2023
@@ -54,8 +55,10 @@ list
 			* removerItem(String nome): Remove um item do carrinho com base no seu nome.
 			* calcularValorTotal(): Calcula e retorna o valor total do carrinho, levando em consideração o preço e a quantidade de cada item.
 			* exibirItens(): Exibe todos os itens presentes no carrinho, mostrando seus nomes, preços e quantidades.
-
-
+	
+	Operações Básicas List: testando os métodos
+	
+	Pesquisa List
 		1. Catálogo de Livros
 			Crie uma classe chamada "CatalogoLivros" que possui uma lista de objetos do tipo "Livro" como atributo. Cada livro possui atributos como título, autor e ano de publicação. Implemente os seguintes métodos:
 
@@ -64,7 +67,8 @@ list
 			* pesquisarPorIntervaloAnos(int anoInicial, int anoFinal): Pesquisa livros publicados em um determinado intervalo de anos e retorna uma lista com os livros encontrados.
 			* pesquisarPorTitulo(String titulo): Pesquisa livros por título e retorna o primeiro livro encontrado.
 
-		2. Soma de Números
+		#fazer
+		2. Soma de Números 
 			Crie uma classe chamada "SomaNumeros" que possui uma lista de números inteiros como atributo. Implemente os seguintes métodos:
 
 			* adicionarNumero(int numero): Adiciona um número à lista de números.
@@ -73,7 +77,10 @@ list
 			* encontrarMenorNumero(): Encontra o menor número na lista e retorna o valor.
 			* exibirNumeros(): Retorna uma lista contendo todos os números presentes na lista.
 
-
+	Pesquisa List: testando os métodos
+	#   Menino um exercício muito grande de abastração,
+	#   consegui fazer, mas consegui entender muito bem não...
+	Ordenação List
 		1. Ordenação de Pessoas
 			Crie uma classe chamada "OrdenacaoPessoas" que possui uma lista de objetos do tipo "Pessoa" como atributo. Cada pessoa possui atributos como nome, idade e altura. Implemente os seguintes métodos:
 
@@ -82,27 +89,117 @@ list
 			* ordenarPorAltura(): Ordena as pessoas da lista por altura usando um Comparator personalizado.
 
 
+		#fazer
 		2. Ordenação de Números
 			Crie uma classe chamada "OrdenacaoNumeros" que possui uma lista de números inteiros como atributo. Implemente os seguintes métodos:
 
 			* adicionarNumero(int numero): Adiciona um número à lista.
 			* ordenarAscendente(): Ordena os números da lista em ordem ascendente usando a interface Comparable e a class Collections.
 			* ordenarDescendente(): Ordena os números da lista em ordem descendente usando um Comparable e a class Collections.
-		
-	Operações Básicas List: testando os métodos
-	Pesquisa List
-	Pesquisa List: testando os métodos
-	Ordenação List
 	Ordenação List: testando os métodos
+
 Set Interface
+dentro de um set NÃO pode ter elementos repetidos.
+
+	1. Conjunto de Convidados
+		Crie uma classe chamada "ConjuntoConvidados" que possui um conjunto de objetos do tipo "Convidado" como atributo. Cada convidado possui atributos como  nome e código do convite. Implemente os seguintes métodos:
+
+		adicionarConvidado(String nome, int codigoConvite): Adiciona um convidado ao conjunto.
+		removerConvidadoPorCodigoConvite(String codigoConvite): Remove um convidado do conjunto com base no código do convite.
+		contarConvidados(): Conta o número total de convidados no Set.
+		exibirConvidados(): Exibe todos os convidados do conjunto.
+
+	2. Conjunto de Palavras Únicas
+		Crie uma classe chamada "ConjuntoPalavrasUnicas" que possui um conjunto de palavras únicas como atributo. Implemente os seguintes métodos:
+
+		adicionarPalavra(String palavra): Adiciona uma palavra ao conjunto.
+		removerPalavra(String palavra): Remove uma palavra do conjunto.
+		verificarPalavra(String palavra): Verifica se uma palavra está presente no conjunto.
+		exibirPalavrasUnicas(): Exibe todas as palavras únicas do conjunto.
+
+Pesquisa em Set
+Ordenação em Set
+
+	1. Cadastro de Produtos
+		Crie uma classe chamada "CadastroProdutos" que possui um conjunto de objetos do tipo "Produto" como atributo. Cada produto possui atributos como nome, cod, preço e quantidade. Implemente os seguintes métodos:
+
+		adicionarProduto(long cod, String nome, double preco, int quantidade): Adiciona um produto ao cadastro.
+		exibirProdutosPorNome(): Exibe todos os produtos do cadastro em ordem alfabética pelo nome.
+		exibirProdutosPorPreco(): Exibe todos os produtos do cadastro em ordem crescente de preço.
+
+	#fazer
+	2. Lista de Alunos
+		Crie uma classe chamada "GerenciadorAlunos" que irá lidar com uma lista de alunos. Cada aluno terá atributos como nome, matrícula e nota. Implementaremos os seguintes métodos:
+
+		adicionarAluno(String nome, Long matricula, double media): Adiciona um aluno ao conjunto.
+		removerAluno(long matricula): Remove um aluno ao conjunto a partir da matricula, se estiver presente.
+		exibirAlunosPorNome(): Exibe todos os alunos do conjunto em ordem alfabética pelo nome.
+		exibirAlunosPorNota(): Exibe todos os alunos do conjunto em ordem crescente de nota.
+		exibirAlunos(): Exibe todos os alunos do conjunto.
+
 	Operações Básicas Set
 	Operações Básicas Set: testando os métodos
 	Pesquisa Set
+	1. Agenda de Contatos
+		Crie uma classe chamada "AgendaContatos" que utilize um Map para armazenar os contatos. Cada contato possui um nome como chave e um número de telefone como valor. Implemente os seguintes métodos:
+
+		adicionarContato(String nome, Integer telefone): Adiciona um contato à agenda, associando o nome do contato ao número de telefone correspondente.
+		removerContato(String nome): Remove um contato da agenda, dado o nome do contato.
+		exibirContatos(): Exibe todos os contatos da agenda, mostrando o nome e o número de telefone de cada contato.
+		pesquisarPorNome(String nome): Pesquisa um contato pelo nome e retorna o número de telefone correspondente.
+
+	#fazer
+	2. Dicionário
+		Crie uma classe chamada "Dicionario" que utilize um Map para armazenar palavras e suas respectivas definições. Implemente os seguintes métodos:
+
+		adicionarPalavra(String palavra, String definicao): Adiciona uma palavra e sua definição ao dicionário, associando a palavra à sua definição correspondente.
+		removerPalavra(String palavra): Remove uma palavra do dicionário, dado o termo a ser removido.
+		exibirPalavras(): Exibe todas as palavras e suas definições do dicionário, mostrando cada palavra seguida de sua respectiva definição.
+		pesquisarPorPalavra(String palavra): Pesquisa uma palavra no dicionário e retorna sua definição correspondente.
 	Pesquisa Set: testando os métodos
 	Ordenação Set
+		#fez este mas todo diferente...
+		1. Estoque de Produtos com Preço
+			Crie uma classe chamada "EstoqueProdutos" que utilize um Map para armazenar os produtos, suas quantidades em estoque e seus respectivos preços. Cada produto possui um código como chave e um objeto Produto como valor, contendo nome, quantidade e preço. Implemente os seguintes métodos:
+
+			adicionarProduto(long cod, String nome, int quantidade, double preco): Adiciona um produto ao estoque, juntamente com a quantidade disponível e o preço.
+			exibirProdutos(): Exibe todos os produtos, suas quantidades em estoque e preços.
+			calcularValorTotalEstoque(): Calcula e retorna o valor total do estoque, considerando a quantidade e o preço de cada produto.
+			obterProdutoMaisCaro(): Retorna o produto mais caro do estoque, ou seja, aquele com o maior preço.
+			obterProdutoMaisBarato(): Retorna o produto mais barato do estoque, ou seja, aquele com o menor preço.
+			obterProdutoMaiorQuantidadeValorTotalNoEstoque(): Retorna o produto que está em maior quantidade no estoque, considerando o valor total de cada produto (quantidade * preço).
 	Ordenação Set: testando os métodos
 
 Map Interface
+
+	2. Contagem de Palavras
+		Crie uma classe chamada "ContagemPalavras" que utilize um Map para armazenar as palavras e a quantidade de vezes que cada palavra aparece em um texto. Implemente os seguintes métodos:
+
+		adicionarPalavra(String palavra, Integer contagem): Adiciona uma palavra à contagem.
+		removerPalavra(String palavra): Remove uma palavra da contagem, se estiver presente.
+		exibirContagemPalavras(): Exibe todas as palavras e suas respectivas contagens.
+		encontrarPalavraMaisFrequente(): Encontra a palavra mais frequente no texto e retorna a palavra e sua contagem.
+
+	1. Agenda de Eventos
+		Crie uma classe chamada "AgendaEventos" que utilize um `Map` para armazenar as datas e seus respectivos Eventos. Cada evento é representado por um objeto da classe "Evento", que possui atributos como nome do evento e o nome da atração. Implemente os seguintes métodos:
+
+		adicionarEvento(LocalDate data, String nome, String atracao): Adiciona um evento à agenda.
+		exibirAgenda(): Exibe a agenda de eventos em ordem crescente de data.
+		obterProximoEvento(): Retorna o próximo evento que ocorrerá.
+
+	2. Livraria Online
+		Crie uma classe chamada "LivrariaOnline" que representa uma livraria online. Essa classe utiliza um Map para armazenar os livros disponíveis na livraria, utilizando o link da obra na Amazon Marketplace como chave e um objeto da classe "Livro" como valor. A classe "Livro" possui atributos como título, autor e preço. Através da classe "LivrariaOnline", implemente os seguintes métodos:
+
+		adicionarLivro(String link, String titulo, String autor, private double preco): Adiciona um livro à livraria, utilizando o ISBN como chave no Map.
+		removerLivro(String titulo): Remove um livro da livraria, dado o titulo do livro.
+		exibirLivrosOrdenadosPorPreco(): Exibe os livros da livraria em ordem crescente de preço.
+		pesquisarLivrosPorAutor(String autor): Retorna uma lista de todos os livros escritos por um determinado autor.
+		obterLivroMaisCaro(): Retorna o livro mais caro disponível na livraria.
+		exibirLivroMaisBarato(): Retorna o livro mais barato disponível na livraria.
+
+
+
+	#vi as aulas não cansei aqui :P
 	Operações Básicas Map
 	Operações Básicas Map: testando os métodos
 	Pesquisa Map
@@ -110,6 +207,8 @@ Map Interface
 	Ordenação Map
 	Ordenação Map - testando os métodos
 	Pesquisa Ordenação - testando os métodos
+
+
 
 
 
