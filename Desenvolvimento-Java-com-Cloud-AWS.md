@@ -260,5 +260,24 @@ Modelagem de dados relacionais
 Normalização de Dados
 
 
-Introdução a Banco de Dados NoSQL
+Introdução a Banco de Dados NoSQL 
 https://github.com/pamelaborges/dio-db-nosql
+	Conceitos básicos dos bancos de dados não relacionais
+		não seguem modelo de tabelas e talacionamentos
+		não relacionais
+		alto volume de dados
+		alt flexibilidade na estrutura de dados
+		onde a consistência imediata dos dados não é critiva
+	Visão geral dos tipos de NoSQL		
+	Introdução ao mongoDB
+		https://www.mongodb.com/
+	Instalação e configuração do mongoDB Atlas
+	#pulou :P
+	Modelagem de dados usando documentos
+	Estratégias de modelagem de dados eficientes e escaláveis
+	Operações no MongoDB
+	Consultas simples
+	Introdução ao Redis
+		try.redis.io
+		consulta apenas pelas chaves, não pelo valor
+	
