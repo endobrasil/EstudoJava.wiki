@@ -348,8 +348,33 @@ Gerenciamento de Dependências e Build em Java com Maven
 			Limpar: clear
 		?maven archetype list
 	POM, dependências e repositórios
+		unidade fundamental apache maven xml, detalha o projeto e como contruir-lo, "buldar, empacotar"
+		super pom -> o que não for sobre escrito ele vai pegar daki...
+		repositórios
+			locais/remotos
+			de plugins			
 	Gerenciando dependências
+		...
+		direta e transitiva: direva vc declarou, transitiva são as dependências das dependências
+		escopo: limina as dependecias transitivas para cada local, teste, runtime, default, provided, system, import, optional, exclusions; Para que o pacote não fique muinto grande com várias dependências de dependências,
 	Maven Buld Lifecucle
+		ciclo de vida de construção
+		fases -> phases
+		objetivos -> goals
+		default -> deploy local
+		validate
+		compile
+		test-compile
+		test
+		integration-test
+		package
+		install
+		deploy
+		clean
+		´pre-site
+		site
+		post-site
+		site-deploy
 	Projetos multi-módulos
 	plugin
 
