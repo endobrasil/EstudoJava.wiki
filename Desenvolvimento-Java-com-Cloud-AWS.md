@@ -331,7 +331,29 @@ Desafios de Código: Aperfeiçoe Sua Lógica e Pensamento Computacional
 		Aprendizado baseado em problemas
 	A Linguagem é Só Um Detalhe... Como Resolver Desafios de Código
 
-Ai tem que copiar e fazer os desafios né...
+
+
+Gerenciamento de Dependências e Build em Java com Maven
+	Introdução, definição e instalação
+		Maven: ferramenta de gerenciar build e dependências de um projeto.
+	Primeiros projeto e conceitos
+		no terminal...
+		mvn archetype:generate -DgroupId=dio.AWS -DartifactId=quick-start-maven -Darchetype=maven-archtype-quickstart -DinteractiveMode=false
+		Criou um projeto, padronizado da internet, montou a estrutura e já da a base para se começar a tarbalhar
+		# não func...
+		* ai no projeto
+			copilar: compile
+			testar: test
+			Empacotar: package
+			Limpar: clear
+		?maven archetype list
+	POM, dependências e repositórios
+	Gerenciando dependências
+	Maven Buld Lifecucle
+	Projetos multi-módulos
+	plugin
+
+
 
 
 Introdução a Banco de Dados Relacionais (SQL)
