@@ -381,6 +381,44 @@ Gerenciamento de Dependências e Build em Java com Maven
 
 
 
+#Foi bem mal feito esta daqui, praso é pra amanhã e desafio não quiz pensar criativamente sobre...
+Desmistificando Microsserviços, BFF e DDD
+
+Testes Unitários Com JUnit
+	after e before
+	assumptions e teste condicionais
+	ordenaçãod e testes
+
+Imersão no Spring Framework com Spring Boot
+	Beans versus Components
+	Scopes - Singleton ou Prototype
+	Properties Value
+	Configuration Properties
+	Conceito de ORM e JPA
+	Spring Data JPA
+	Conexão com Postgres
+	JPA Repository
+
+Criando uma API REST Documentada com Spring Web e Swagger
+
+Adicionando Segurança a uma API REST com Spring Security
+
+Desafio
+Explorando padrões de projetos java
+	* singleton: uma instancia criada de forma única, e esta reutilizada
+	https://stackoverflow.com/questions/15019306/regarding-static-holder-singleton-pattern/24018148#24018148
+	* strategy
+		bolar estrategias a situações, robo
+	* facade
+		uma interface mais simples
+https://start.spring.io/
+H2 -> banco de dados em memória
+
+https://github.com/digitalinnovationone/lab-padroes-projeto-java
+https://github.com/digitalinnovationone/lab-padroes-projeto-spring
+
+
+
 Introdução a Banco de Dados Relacionais (SQL)
 https://github.com/pamelaborges/dio-bd-relacional
 	Apresentação Pessoal
