@@ -1,27 +1,27 @@
 # Princípios de Desenvolvimento Ágil e Colaborativo
 
-## Trabalhando em Equipes Ágeis
-### Introdução à cultura ágil
+> ## Trabalhando em Equipes Ágeis
+>>### Introdução à cultura ágil
 * Agilidade X rapidez
 * Os valores do manifesto Ágil
 * os 12 princípios do manifesto
 * características de um time ágil
 * agilidade na tecnologia
 
-### Gerenciamento de projetos e gestão ágil
+>>### Gerenciamento de projetos e gestão ágil
 * Projeto x Processo
 * Modelo Ágil x Tradicional
 * O que é Gestão Ágil?
 
-### métodos e ferramentas ágeis
-	* O que é Scrum
-	* O Framework Scrum
-	* O que é XP?
-	* Kanban
-	* O que é OKR?
-	* Exemplo OKR
-	* Os Benefícios do OKR
-	* Ferramentas para Gestão Ágil
+>>### métodos e ferramentas ágeis
+* O que é Scrum
+* O Framework Scrum
+* O que é XP?
+* Kanban
+* O que é OKR?
+* Exemplo OKR
+* Os Benefícios do OKR
+* Ferramentas para Gestão Ágil
 
 ## Versionamento de Código com Git e GitHub
 ## Desafios de Projetos: Crie Um Portfólio Vencedor
@@ -41,7 +41,7 @@
 ## Adicionando Segurança a uma API REST com Spring Security
 ## Arquitetura Orientada a Eventos com Java, Spring Boot e Kafka
 > ### Aprenda como relaciona java, spring boot e kafka
-	`https://github.com/expertos-tech/dio-tutorial-kafka`
+`https://github.com/expertos-tech/dio-tutorial-kafka`
 >>* Conceitos iniciais
 >>* Diagramando o projeto
 >>* Por dentro da interface da plataforma docker e requisitos básicos
