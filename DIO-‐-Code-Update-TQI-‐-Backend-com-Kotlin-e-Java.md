@@ -23,9 +23,9 @@
 >>> * Os Benefícios do OKR
 >>> * Ferramentas para Gestão Ágil
 
-## Versionamento de Código com Git e GitHub
-## Desafios de Projetos: Crie Um Portfólio Vencedor
-## Contribuindo em um Projeto Open Source no GitHub
+>## Versionamento de Código com Git e GitHub
+>## Desafios de Projetos: Crie Um Portfólio Vencedor
+>## Contribuindo em um Projeto Open Source no GitHub
 
 
 # Desmitificando Kotlin para Programadores Java
