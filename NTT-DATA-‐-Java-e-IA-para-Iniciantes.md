@@ -16,9 +16,21 @@ dio.me
 * # Introdução à Engenharia de Prompts e GitHub Copilot com Java
  * * ## Introdução à Engenharia de Prompts
  * * ## Técnicas de Engenharia de Prompt
+ * * * Conhecendo o Prompt
+ * * * * Garantir a clareza o contexto e a precisão
+ * * * Componentes de um Prompt
+ * * * * Instrução
+ * * * * Exemplos (Few-shot Learning) -> ele aprende a tarefa com alguns exemplos de interação
+ * * * * Contexto ou Configuração -> papel do modelo e o senário 
+ * * * * Restrições ou Limitações -> limistes da resposta, formato, escopo do conteúdo
+ * * * * Conteúdo Principal -> texto central para o processamento, o foco do trabalho...
+ * * * * Indicações -> guia para gerar saídas expecíficas, peço formato de lista / pontos a serem abordados
+ * * * * Formato de Saída
+ * * * * Conteúdo de Suporte
+ * * * Técnicas de Engenharia de Prompt
  * * ## Conhecendo o GitHub Copilot: Aumentando sua Produtividade na Programação
  * * ## Configurando e Usando o GitHub Copilot
- * * ##Debugando Códigos em Java com o GitHub Copilot
+ * * ## Debugando Códigos em Java com o GitHub Copilot
 
 
 * # Programação Orientada a Objetos e Estruturas de Dados com Java
