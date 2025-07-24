@@ -34,6 +34,11 @@ dio.me
 
 
 * # Programação Orientada a Objetos e Estruturas de Dados com Java
+* * ## Java e a Arte da Abstração com Classes e Encapsulamento
+* * ## Herança e Polimorfismo em Java
+* * ## Dominando Interfaces e Lambda em Java
+* * ## Praticando com Collections e Outras Classes Úteis do Java
+
 
 * # Debugging em Java
 
